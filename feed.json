@@ -2,6 +2,12 @@
   "source": "https://hamakore.yokohama/feed",
   "items": [
     {
+      "title": "横浜生まれのカフェ「トースター」元町に新店オープン！食パン主役に新しい朝食文化を提案",
+      "link": "https://hamakore.yokohama/toaster-yokohama-motomachi-202612/",
+      "image": "https://hamakore.yokohama/uploads/2026/12/toaster-yokohama-motomachi-202612-01.jpg",
+      "date": "2026-12-02T01:14:23+00:00"
+    },
+    {
       "title": "洋食レストラン「横濱洋食 鷗亭」横浜ハンマーヘッドに誕生！横浜ゆかりの味が一軒に、懐かしのレトロな一杯も",
       "link": "https://hamakore.yokohama/kamometei-yokohama-hammerhead-202612/",
       "image": "https://hamakore.yokohama/uploads/2026/11/kamometei-yokohama-hammerhead-202611-01.jpg",
@@ -54,12 +60,6 @@
       "link": "https://hamakore.yokohama/mmterrasse-wintermarket-202611/",
       "image": "https://hamakore.yokohama/uploads/2026/11/mmterrasse-wintermarket-202611-01.jpg",
       "date": "2026-11-25T01:46:13+00:00"
-    },
-    {
-      "title": "横浜公園「ボールパーククリスマス」スタジアム前に巨大ツリーやマーケット登場！日本大通りライトアップ散策",
-      "link": "https://hamakore.yokohama/ballpark-xmas-yokohama-2026-report/",
-      "image": "https://hamakore.yokohama/uploads/2026/11/ballpark-xmas-yokohama-2026-report-17.jpg",
-      "date": "2026-11-22T02:30:01+00:00"
     }
   ]
 }
